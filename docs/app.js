@@ -16,7 +16,7 @@
     "nav.ai": ["AI Assistant", "المساعد الذكي"], "nav.about": ["About", "من نحن"], "nav.contact": ["Contact", "تواصل معنا"],
     "hero.eyebrow": ["Business Bay · Dubai · Since 2018", "بزنس باي · دبي · منذ 2018"],
     "hero.title": ["Your trusted<br><em>real estate experts</em> in Dubai", "خبراؤك العقاريون<br><em>الموثوقون في دبي</em>"],
-    "hero.sub": ["An Emirati-owned brokerage in the heart of Business Bay. Buy, rent or invest with confidence: our team and our AI assistant answer you any time, in any language.", "شركة إماراتية في قلب بزنس باي. نساعدك تشتري، تستأجر أو تستثمر بثقة، وفريقنا ومساعدنا الذكي يردّون عليك في أي وقت، بأي لغة."],
+    "hero.sub": ["An Emirati-owned brokerage in the heart of Business Bay. Buy, rent or invest with confidence: our team and our AI assistant answer you any time, in Arabic or English.", "شركة إماراتية في قلب بزنس باي. نساعدك تشتري، تستأجر أو تستثمر بثقة، وفريقنا ومساعدنا الذكي يردّون عليك في أي وقت، بالعربي أو الإنجليزي."],
     "hero.cta1": ["Browse properties", "تصفّح العقارات"], "hero.cta2": ["WhatsApp Ali directly", "واتساب علي مباشرة"],
     "hero.cta3": ["Talk to our AI assistant", "تحدّث مع المساعد الذكي"], "hero.cta3s": ["Voice conversation with AI · available 24/7", "محادثة صوتية مع الذكاء الاصطناعي · متاح 24/7"],
     "s.deal": ["Looking to", "الطلب"], "s.any": ["Buy or rent", "شراء أو إيجار"], "s.buy": ["Buy", "شراء"], "s.rent": ["Rent", "إيجار"],
@@ -33,7 +33,7 @@
     "sv.sub": ["One team with you from the first question to the keys.", "فريق واحد يرافقك من أول سؤال حتى استلام المفتاح."],
     "ai.eyebrow": ["Never miss a client", "لا تفوّت أي عميل"], "ai.title": ["An assistant that works 24/7 while you close deals", "مساعد يعمل 24/7، وأنت تُغلق الصفقات"],
     "ai.sub": ["A buyer in New York asks at 3am Dubai time? The assistant answers in their language, understands what they need, books the viewing, and sends you a ready summary.", "عميل من نيويورك يسأل الساعة 3 الفجر بتوقيت دبي؟ المساعد يرد فوراً بلغته، يفهم احتياجه، يحجز له المعاينة، ويرسل لك ملخصاً جاهزاً."],
-    "ai.s1": ["Answers in seconds", "يرد خلال ثوانٍ"], "ai.s1p": ["By chat or a voice call, in Arabic, English, Russian, Chinese and more.", "بالكتابة أو بمكالمة صوتية، بالعربي والإنجليزي والروسي والصيني وغيرها."],
+    "ai.s1": ["Answers in seconds", "يرد خلال ثوانٍ"], "ai.s1p": ["By chat or a voice call, in Arabic or English.", "بالكتابة أو بمكالمة صوتية، بالعربي أو الإنجليزي."],
     "ai.s2": ["Understands the buyer", "يفهم نوع المشتري"], "ai.s2p": ["Home or investment, budget, area, cash or mortgage, and when they want to buy.", "سكن أو استثمار، الميزانية، المنطقة، كاش أو تمويل، ومتى يريد الشراء."],
     "ai.s3": ["Books the viewing", "يحجز المعاينة"], "ai.s3p": ["In person or by video call, at a time that suits the client and your diary.", "حضورية أو جولة فيديو، في الوقت الذي يناسب العميل وجدولك."],
     "ai.s4": ["Alerts you on WhatsApp", "ينبّهك على واتساب"], "ai.s4p": ["A complete client card reaches you instantly, so you never ask twice.", "بطاقة عميل كاملة تصلك فوراً، فلا تعيد السؤال من جديد."],
@@ -225,7 +225,7 @@
   function chips(list) { quick.innerHTML = ""; (list || []).forEach((c) => { const b = document.createElement("button"); b.type = "button"; b.textContent = c; b.onclick = () => send(c); quick.appendChild(b); }); }
   function resetChat() {
     body.innerHTML = ""; history = [];
-    const hi = T("Welcome to TAMM Real Estate. I'm the AI assistant and I'm here 24/7, in any language.\nAre you looking to buy, rent or invest?", "حياك الله في TAMM Real Estate. أنا المساعد الذكي، معك على مدار الساعة وبأي لغة.\nتدوّر على شراء، إيجار، ولا استثمار؟");
+    const hi = T("Welcome to TAMM Real Estate. I'm the AI assistant and I'm here 24/7, in Arabic or English.\nAre you looking to buy, rent or invest?", "حياك الله في TAMM Real Estate. أنا المساعد الذكي، معك على مدار الساعة بالعربي والإنجليزي.\nتدوّر على شراء، إيجار، ولا استثمار؟");
     add(hi, "bot"); history.push({ role: "model", text: hi });
     chips(lang === "ar" ? ["أبي أستثمر في بزنس باي", "أبحث عن شقة للإيجار", "I'm abroad, can I buy remotely?", "أبي أحجز معاينة"] : ["I want to invest in Business Bay", "Looking for a 2BR to rent", "Golden Visa options?", "أبي شقة في داون تاون"]);
   }
