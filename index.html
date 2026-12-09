@@ -1,376 +1,305 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<meta name="robots" content="noindex,nofollow">
-<meta name="theme-color" content="#1c2f52">
-<title>TAMM Real Estate | عقارك في دبي يبدأ من هنا</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&family=Cormorant+Garamond:wght@500;600&family=Josefin+Sans:wght@300;400&display=swap" rel="stylesheet">
-<style>
-:root{--navy:#1c2f52;--navy2:#14223d;--navy3:#2a4373;--gold:#c6a467;--gold2:#e4cc9c;--paper:#f7f5f0;--ink:#16203a;--muted:#6a7287;--line:#e6e2d8;--ok:#1f9d63;--r:18px}
-*{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font-family:Tajawal,system-ui,sans-serif;color:var(--ink);background:var(--paper);font-size:16px;line-height:1.7;-webkit-font-smoothing:antialiased}
-a{color:inherit}button{font-family:inherit}
-.wrap{max-width:1200px;margin:0 auto;padding:0 20px}
-.demo-strip{background:linear-gradient(90deg,var(--gold),var(--gold2),var(--gold));color:var(--navy2);text-align:center;font-size:.88rem;font-weight:700;padding:7px 12px}
-.demo-strip a{text-decoration:underline}
-
-/* header */
-header{background:var(--navy2);color:#fff;position:sticky;top:0;z-index:40;border-bottom:1px solid rgba(255,255,255,.06)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:70px;gap:16px}
-.logo{display:flex;flex-direction:column;align-items:center;line-height:1;text-decoration:none;direction:ltr}
-.logo .t{font-family:'Josefin Sans',sans-serif;font-weight:300;font-size:1.65rem;letter-spacing:.16em}
-.logo .s{font-family:'Cormorant Garamond',serif;font-size:.68rem;letter-spacing:.32em;margin-top:4px;color:var(--gold2)}
-nav{display:flex;gap:26px;font-weight:500}nav a{text-decoration:none;opacity:.85}nav a:hover{opacity:1;color:var(--gold2)}
-.hbtn{background:var(--gold);color:var(--navy2);border:0;border-radius:999px;padding:10px 18px;font-weight:800;cursor:pointer;white-space:nowrap}
-@media(max-width:860px){nav{display:none}}
-
-/* hero */
-.hero{background:radial-gradient(1200px 500px at 80% -10%,#2b4677 0,transparent 60%),linear-gradient(180deg,var(--navy2),var(--navy));color:#fff;position:relative;overflow:hidden}
-.hero .skyline{position:absolute;inset:auto 0 0 0;height:180px;opacity:.13;pointer-events:none}
-.hero .wrap{display:grid;grid-template-columns:1.05fr .95fr;gap:42px;padding-top:54px;padding-bottom:64px;position:relative}
-@media(max-width:980px){.hero .wrap{display:flex;flex-direction:column;gap:22px;padding-top:30px}.hero-text{display:contents}.hero-text>*{margin-top:0;margin-bottom:0}#chat{order:5}.search{order:6}.trust{order:7}.chat{height:520px}}
-.eyebrow{display:inline-flex;align-items:center;gap:8px;border:1px solid rgba(228,204,156,.35);color:var(--gold2);padding:5px 14px;border-radius:999px;font-size:.88rem}
-.eyebrow i{width:7px;height:7px;border-radius:50%;background:#3ddc97;box-shadow:0 0 0 4px rgba(61,220,151,.2)}
-h1{font-size:clamp(2rem,4.6vw,3.3rem);line-height:1.2;margin:18px 0 14px;font-weight:800}
-h1 em{font-style:normal;color:var(--gold2)}
-.lead-p{font-size:1.12rem;color:#d4dbea;max-width:560px;margin:0 0 26px}
-.search{background:#fff;border-radius:16px;padding:10px;display:grid;grid-template-columns:repeat(3,1fr) auto;gap:8px;max-width:620px;box-shadow:0 20px 50px rgba(0,0,0,.25)}
-.search select{border:1px solid var(--line);border-radius:10px;padding:11px 10px;font:inherit;color:var(--ink);background:#fafaf8}
-.search button{background:var(--navy);color:#fff;border:0;border-radius:10px;padding:0 22px;font-weight:800;cursor:pointer}
-@media(max-width:620px){.search{grid-template-columns:1fr 1fr}.search button{grid-column:span 2;padding:12px}}
-.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:28px;color:#c5cee0;font-size:.95rem}
-.trust b{color:#fff;font-size:1.35rem;display:block;line-height:1.2}
-
-/* chat */
-.chat{background:#fff;color:var(--ink);border-radius:22px;box-shadow:0 30px 80px rgba(0,0,0,.35);display:flex;flex-direction:column;height:560px;overflow:hidden;border:1px solid rgba(255,255,255,.2)}
-.chat-h{background:linear-gradient(135deg,var(--navy),var(--navy3));color:#fff;padding:14px 16px;display:flex;align-items:center;gap:12px}
-.av{width:42px;height:42px;border-radius:50%;background:var(--gold);color:var(--navy2);display:grid;place-items:center;font-family:'Josefin Sans';font-size:1.1rem;font-weight:400;flex:none}
-.chat-h b{display:block}.chat-h small{color:#b9e8cf;display:flex;align-items:center;gap:6px}.chat-h small i{width:7px;height:7px;border-radius:50%;background:#3ddc97}
-.chat-h .langs{margin-inline-start:auto;font-size:.75rem;color:#c5cee0;text-align:left}
-.msgs{flex:1;overflow-y:auto;padding:16px;background:#f4f2ec;display:flex;flex-direction:column;gap:10px}
-.m{max-width:84%;padding:10px 14px;border-radius:16px;white-space:pre-wrap;word-wrap:break-word;font-size:.98rem;line-height:1.6;animation:pop .25s ease}
-.m.bot{background:#fff;align-self:flex-start;border-start-start-radius:4px;box-shadow:0 1px 2px rgba(0,0,0,.05)}
-.m.me{background:var(--navy);color:#fff;align-self:flex-end;border-start-end-radius:4px}
-@keyframes pop{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
-.typing{display:inline-flex;gap:4px;padding:14px}.typing i{width:7px;height:7px;border-radius:50%;background:#9aa3b5;animation:b 1.2s infinite}.typing i:nth-child(2){animation-delay:.15s}.typing i:nth-child(3){animation-delay:.3s}
-@keyframes b{0%,60%,100%{transform:translateY(0);opacity:.5}30%{transform:translateY(-5px);opacity:1}}
-.booked{align-self:stretch;background:linear-gradient(135deg,#eafaf2,#fff);border:1px solid #bfe9d3;border-radius:14px;padding:12px 14px;font-size:.95rem}
-.booked b{color:var(--ok)}
-.chips{display:flex;gap:6px;flex-wrap:wrap;padding:8px 12px 0;background:#f4f2ec}
-.chip{border:1px solid #d9d3c4;background:#fff;border-radius:999px;padding:6px 12px;font-size:.86rem;cursor:pointer;color:var(--navy)}
-.chip:hover{border-color:var(--gold);background:#fffaf0}
-.inp{display:flex;gap:8px;padding:10px 12px 12px;background:#f4f2ec}
-.inp input{flex:1;border:1px solid #ddd8cb;border-radius:999px;padding:12px 16px;font:inherit;background:#fff;outline:none}
-.inp input:focus{border-color:var(--gold)}
-.inp button{width:46px;height:46px;border-radius:50%;border:0;background:var(--navy);color:#fff;cursor:pointer;display:grid;place-items:center;flex:none}
-.inp button svg{transform:scaleX(-1)}
-
-/* lead card (what Ali receives) */
-.ali{margin-top:16px;background:rgba(255,255,255,.07);border:1px dashed rgba(228,204,156,.5);border-radius:18px;padding:14px 16px;color:#fff}
-.ali-h{display:flex;justify-content:space-between;align-items:center;gap:8px;font-weight:700;color:var(--gold2);font-size:.95rem}
-.ali-h span{font-weight:500;color:#aeb8cc;font-size:.78rem}
-.fields{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;margin-top:10px;font-size:.88rem}
-.fields div{display:flex;justify-content:space-between;gap:8px;border-bottom:1px solid rgba(255,255,255,.08);padding:3px 0}
-.fields dt{color:#aeb8cc}.fields dd{margin:0;font-weight:700;text-align:left;transition:color .4s}
-.fields dd.new{color:#3ddc97}
-.ali-s{margin-top:10px;font-size:.85rem;color:#c5cee0;display:flex;align-items:center;gap:8px}
-.ali-s.done{color:#3ddc97;font-weight:700}
-
-/* sections */
-section{padding:70px 0;scroll-margin-top:70px}#chat{scroll-margin-top:80px}
-.sh{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:26px}
-.sh h2{font-size:clamp(1.6rem,3vw,2.2rem);margin:0;line-height:1.3}
-.sh p{margin:4px 0 0;color:var(--muted)}
-.kicker{color:var(--gold);font-weight:800;font-size:.85rem;letter-spacing:.04em}
-.tabs{display:flex;gap:6px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:4px}
-.tabs button{border:0;background:none;padding:8px 16px;border-radius:999px;cursor:pointer;font-weight:700;color:var(--muted)}
-.tabs button.on{background:var(--navy);color:#fff}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(270px,1fr));gap:18px}
-.card{background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);transition:transform .2s,box-shadow .2s;display:flex;flex-direction:column}
-.card:hover{transform:translateY(-3px);box-shadow:0 18px 40px rgba(20,34,61,.1)}
-.art{height:170px;position:relative;overflow:hidden}
-.art svg{position:absolute;inset:0;width:100%;height:100%}
-.badge{position:absolute;top:12px;right:12px;background:rgba(255,255,255,.95);color:var(--navy);font-size:.78rem;font-weight:800;padding:4px 10px;border-radius:999px}
-.badge.rent{background:var(--gold);color:var(--navy2)}
-.tag{position:absolute;bottom:12px;left:12px;background:rgba(20,34,61,.75);color:#fff;font-size:.78rem;padding:3px 10px;border-radius:999px;backdrop-filter:blur(4px)}
-.cb{padding:14px 16px 16px;display:flex;flex-direction:column;gap:4px;flex:1}
-.price{font-size:1.3rem;font-weight:800;color:var(--navy);direction:ltr;text-align:right}
-.price small{font-size:.8rem;color:var(--muted);font-weight:500}
-.cb h3{margin:0;font-size:1.05rem}
-.loc{color:var(--muted);font-size:.92rem}
-.specs{display:flex;gap:14px;color:var(--muted);font-size:.86rem;margin-top:4px;border-top:1px solid var(--line);padding-top:8px}
-.ask{margin-top:10px;border:1px solid var(--navy);background:#fff;color:var(--navy);border-radius:10px;padding:9px;font-weight:700;cursor:pointer}
-.ask:hover{background:var(--navy);color:#fff}
-.empty{grid-column:1/-1;text-align:center;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--r);padding:30px}
-
-.areas{display:flex;flex-wrap:wrap;gap:10px}
-.area{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px 18px;cursor:pointer;min-width:170px;transition:.2s}
-.area:hover{border-color:var(--gold);transform:translateY(-2px)}
-.area b{display:block;font-size:1.02rem}.area span{color:var(--muted);font-size:.85rem}
-
-.dark{background:var(--navy2);color:#fff}
-.dark .sh p{color:#aeb8cc}
-.how{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
-@media(max-width:900px){.how{grid-template-columns:1fr 1fr}}@media(max-width:520px){.how{grid-template-columns:1fr}}
-.step{background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:var(--r);padding:20px}
-.step .n{width:38px;height:38px;border-radius:12px;background:var(--gold);color:var(--navy2);display:grid;place-items:center;font-weight:800;margin-bottom:12px}
-.step b{display:block;font-size:1.08rem;margin-bottom:4px}.step p{margin:0;color:#c5cee0;font-size:.95rem}
-
-.about{display:grid;grid-template-columns:auto 1fr;gap:30px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:24px;padding:30px}
-@media(max-width:700px){.about{grid-template-columns:1fr;text-align:center}}
-.mono{width:130px;height:130px;border-radius:28px;background:linear-gradient(135deg,var(--navy),var(--navy3));color:var(--gold2);display:grid;place-items:center;font-family:'Cormorant Garamond';font-size:3rem;margin:auto}
-.about h3{margin:0;font-size:1.5rem}.about .role{color:var(--gold);font-weight:700}
-.about p{color:#465068;margin:10px 0 0}
-.facts{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
-.facts span{background:var(--paper);border:1px solid var(--line);border-radius:999px;padding:5px 12px;font-size:.86rem}
-
-.contact{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
-@media(max-width:800px){.contact{grid-template-columns:1fr}}
-.cc{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px;text-decoration:none;display:block}
-.cc small{color:var(--muted)}.cc b{display:block;font-size:1.08rem;margin-top:4px}
-footer{background:var(--navy2);color:#aeb8cc;padding:30px 0;font-size:.9rem}
-footer .wrap{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center}
-
-.fab{position:fixed;bottom:20px;left:20px;z-index:50;background:var(--gold);color:var(--navy2);border:0;border-radius:999px;padding:14px 20px;font-weight:800;box-shadow:0 12px 30px rgba(0,0,0,.25);cursor:pointer;display:flex;gap:8px;align-items:center}
-.fab.hide{opacity:0;pointer-events:none;transform:translateY(20px)}.fab{transition:.25s}
-.fab i{width:9px;height:9px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(31,157,99,.25)}
-</style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>TAMM Real Estate | خبراؤك العقاريون الموثوقون في دبي</title>
+  <meta name="description" content="TAMM Real Estate: an Emirati-owned brokerage in Business Bay, Dubai. Buy, rent and invest with a team that answers you 24/7.">
+  <!-- Concept sample: keep out of search engines until the client approves it -->
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="theme-color" content="#070d19">
+  <meta property="og:title" content="TAMM Real Estate | Your Trusted Real Estate Experts in Dubai">
+  <meta property="og:description" content="Buy, rent and invest in Dubai. AI property assistant available 24/7.">
+  <meta property="og:image" content="https://images.unsplash.com/photo-1739900292622-a7f860175aad?w=1200&q=70&auto=format&fit=crop">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%2314233f'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='26' fill='%23d8bd85' text-anchor='middle' letter-spacing='1'%3ET%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://images.unsplash.com">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;500;600;700&family=IBM+Plex+Sans+Arabic:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Josefin+Sans:wght@300;400&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<div class="demo-strip">نموذج تجريبي أُعدّ خصيصاً لـ TAMM Real Estate · المساعد الذكي يعمل فعلياً، <a href="#chat">جرّبه بنفسك ↓</a></div>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-bed" viewBox="0 0 24 24"><path d="M3 18v-7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v7M3 14h18M3 18v2M21 18v2M7 9V6h4v3M13 9V6h4v3"/></symbol>
+    <symbol id="i-bath" viewBox="0 0 24 24"><path d="M4 12h16v3a4 4 0 0 1-4 4H8a4 4 0 0 1-4-4zM6 12V5a2 2 0 0 1 3.5-1.3M7 19l-1 2M17 19l1 2"/></symbol>
+    <symbol id="i-size" viewBox="0 0 24 24"><path d="M4 9V4h5M20 15v5h-5M4 4l6 6M20 20l-6-6M15 4h5v5M9 20H4v-5"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3M14 9l2 2"/></symbol>
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 11l9-7 9 7M5 10v10h14V10M10 20v-6h4v6"/></symbol>
+    <symbol id="i-chart" viewBox="0 0 24 24"><path d="M3 20h18M6 16l4-5 3 3 5-7M15 7h3v3"/></symbol>
+    <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 4.5-3.4 8.3-8 9-4.6-.7-8-4.5-8-9V6z"/><path d="M8.5 12l2.5 2.5 4.5-5"/></symbol>
+    <symbol id="i-crane" viewBox="0 0 24 24"><path d="M6 21V4h2v17M3 21h8M7 4h13l-3 4M17 8v4M15 12h4v3h-4zM8 7l4-3"/></symbol>
+    <symbol id="i-brief" viewBox="0 0 24 24"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2M3 13h18"/></symbol>
+    <symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="8.5" r="1.5"/></symbol>
+    <symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+    <symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 9l9-5 9 5M5 9v9M9.5 9v9M14.5 9v9M19 9v9M3 21h18"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M4 5h16a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H9l-5 4V6a1 1 0 0 1 1-1z"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25c1.1.37 2.3.57 3.6.57a1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4M8 14h3"/></symbol>
+    <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+    <symbol id="i-ai" viewBox="0 0 24 24"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M19 15l.8 2.2L22 18l-2.2.8L19 21l-.8-2.2L16 18l2.2-.8z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></symbol>
+    <symbol id="i-wa" viewBox="0 0 24 24"><path d="M12 3a9 9 0 0 0-7.8 13.4L3 21l4.7-1.2A9 9 0 1 0 12 3z"/><path d="M8.6 8.2c.2-.5.5-.5.8-.5h.5c.2 0 .4 0 .5.4l.7 1.7c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.5.8 1.1 1.5 1.9 2 .2.1.4.1.5 0l.6-.7c.2-.2.4-.2.6-.1l1.6.8c.2.1.4.2.4.4 0 .3-.1 1-.6 1.4-.5.4-1.3.6-2.3.3-1.9-.6-3.6-2.2-4.5-3.9-.5-1-.6-2.1-.1-3.1z"/></symbol>
+  </svg>
 
-<header><div class="wrap">
-  <a class="logo" href="#top" aria-label="TAMM Real Estate"><span class="t">TAMM</span><span class="s">REAL ESTATE</span></a>
-  <nav><a href="#props">العقارات</a><a href="#areas">المناطق</a><a href="#how">كيف نخدمك</a><a href="#about">من نحن</a><a href="#contact">تواصل معنا</a></nav>
-  <button class="hbtn" data-open-chat>تحدث معنا الآن</button>
-</div></header>
+  <a class="skip" href="#main" data-i18n="skip">تخطَّ إلى المحتوى</a>
 
-<div class="hero" id="top">
-  <svg class="skyline" viewBox="0 0 1200 180" preserveAspectRatio="none" fill="#fff"><path d="M0 180V120h40V90h30v30h25V60h20v-20h10v20h20v120h20V100h40V70h15v-30h8v30h15v110h30V110h35V80h25v100h20V40l12-30 12 30v140h25V95h40v85h20V70h30V30h6V0h4v30h6v40h30v110h25V120h35V85h30v95h30V60h18V45h14v15h18v120h25V100h45v80h20V75h35v105h30V115h40V90h30v90h25V65h22v115h30V110h40v70z"/></svg>
-  <div class="wrap">
-    <div class="hero-text">
-      <span class="eyebrow"><i></i> متاحون 24/7 · عربي · English · Русский · 中文</span>
-      <h1>عقارك في دبي<br><em>يبدأ من هنا.</em></h1>
-      <p class="lead-p">شركة إماراتية من قلب بزنس باي. بيع، إيجار واستثمار في أرقى مناطق دبي. اسأل مساعدنا الذكي أي وقت، ليل أو نهار، يرد عليك خلال ثوانٍ ويحجز لك موعد المعاينة.</p>
-      <form class="search" id="search">
-        <select id="s-deal" aria-label="نوع الطلب"><option value="">شراء أو إيجار</option><option value="sale">شراء</option><option value="rent">إيجار</option></select>
-        <select id="s-area" aria-label="المنطقة"><option value="">كل المناطق</option></select>
-        <select id="s-budget" aria-label="الميزانية"><option value="">أي ميزانية</option><option value="0-1000000">حتى 1 مليون</option><option value="1000000-2500000">1 – 2.5 مليون</option><option value="2500000-99999999">أكثر من 2.5 مليون</option></select>
-        <button type="submit">ابحث</button>
-      </form>
-      <div class="trust">
-        <div><b dir="ltr">8+</b>سنوات في سوق دبي</div>
-        <div><b>31</b>صفقة مُغلقة</div>
-        <div><b dir="ltr">37M+</b>درهم قيمة الصفقات</div>
-        <div><b>ORN 27030</b>مرخّصة من ريرا</div>
+  <header class="nav" id="top">
+    <div class="demo-bar" data-i18n-html="demo.bar"><b>نموذج تجريبي</b> مُعدّ خصيصاً لـ TAMM Real Estate. المساعد الذكي بالكتابة والمكالمة الصوتية يعمل فعلياً، جرّبه.</div>
+    <div class="wrap nav-inner">
+      <a href="#hero" class="logo" aria-label="TAMM Real Estate">
+        <span class="logo-t">TAMM</span><span class="logo-s">REAL ESTATE</span>
+      </a>
+      <nav class="nav-links" id="navLinks" aria-label="Main">
+        <a href="#properties" data-i18n="nav.props">العقارات</a>
+        <a href="#areas" data-i18n="nav.areas">المناطق</a>
+        <a href="#services" data-i18n="nav.services">خدماتنا</a>
+        <a href="#assistant" data-i18n="nav.ai">المساعد الذكي</a>
+        <a href="#about" data-i18n="nav.about">من نحن</a>
+        <a href="#contact" data-i18n="nav.contact">تواصل معنا</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="lang" id="langBtn" type="button" aria-label="Switch to English">English</button>
+        <button class="burger" id="burger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks"><span></span><span></span></button>
       </div>
     </div>
+  </header>
 
-    <div id="chat">
-      <div class="chat">
-        <div class="chat-h">
-          <div class="av">T</div>
-          <div><b>مساعد TAMM الذكي</b><small><i></i> متصل الآن · يرد فوراً</small></div>
-          <div class="langs">AI Assistant<br>24/7</div>
+  <main id="main">
+    <!-- HERO -->
+    <section class="hero" id="hero">
+      <div class="hero-bg" aria-hidden="true"><img src="https://images.unsplash.com/photo-1739900292622-a7f860175aad?w=2000&q=75&auto=format&fit=crop" alt="" fetchpriority="high"></div>
+      <div class="wrap hero-content">
+        <p class="eyebrow reveal" data-i18n="hero.eyebrow">بزنس باي · دبي · منذ 2018</p>
+        <h1 class="reveal" data-i18n-html="hero.title">خبراؤك العقاريون<br><em>الموثوقون في دبي</em></h1>
+        <p class="lead reveal" data-i18n="hero.sub">شركة إماراتية في قلب بزنس باي. نساعدك تشتري، تستأجر أو تستثمر بثقة، وفريقنا ومساعدنا الذكي يردّون عليك في أي وقت، بأي لغة.</p>
+        <div class="btns reveal">
+          <a href="#properties" class="btn btn-primary" data-i18n="hero.cta1">تصفّح العقارات</a>
+          <a href="https://wa.me/971506285858" target="_blank" rel="noopener" class="btn btn-ghost btn-wa"><svg class="ic"><use href="#i-wa"/></svg><span data-i18n="hero.cta2">واتساب علي مباشرة</span></a>
         </div>
-        <div class="msgs" id="msgs" aria-live="polite"></div>
-        <div class="chips" id="chips"></div>
-        <form class="inp" id="form">
-          <input id="q" autocomplete="off" placeholder="اكتب سؤالك… مثلاً: أبي شقة للاستثمار بميزانية مليون" aria-label="رسالتك">
-          <button type="submit" aria-label="إرسال"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 2 11 13"/><path d="M22 2 15 22l-4-9-9-4z"/></svg></button>
+        <button type="button" class="call-cta reveal" data-call>
+          <span class="call-dot" aria-hidden="true"><svg><use href="#i-mic"/></svg></span>
+          <span><b><span data-i18n="hero.cta3">تحدّث مع المساعد الذكي</span><i class="ai-badge">AI</i></b><small data-i18n="hero.cta3s">محادثة صوتية مع الذكاء الاصطناعي · متاح 24/7</small></span>
+        </button>
+
+        <form class="search reveal" id="search" aria-label="Property search">
+          <label><span data-i18n="s.deal">الطلب</span>
+            <select id="sDeal"><option value="" data-i18n="s.any">الكل</option><option value="sale" data-i18n="s.buy">شراء</option><option value="rent" data-i18n="s.rent">إيجار</option></select></label>
+          <label><span data-i18n="s.area">المنطقة</span><select id="sArea"></select></label>
+          <label><span data-i18n="s.budget">الميزانية</span>
+            <select id="sBudget"><option value="" data-i18n="s.anyBudget">أي ميزانية</option><option value="0-1000000" data-i18n="s.b1">حتى 1 مليون درهم</option><option value="1000000-2500000" data-i18n="s.b2">1 – 2.5 مليون درهم</option><option value="2500000-1e12" data-i18n="s.b3">أكثر من 2.5 مليون درهم</option></select></label>
+          <button class="btn btn-primary" type="submit"><span data-i18n="s.go">ابحث</span><svg class="ic"><use href="#i-arrow"/></svg></button>
         </form>
       </div>
+      <a href="#stats" class="scroll-cue" aria-label="Scroll"><span></span></a>
+    </section>
 
-      <div class="ali" id="ali">
-        <div class="ali-h">📲 هذا ما يصلك أنت يا أستاذ علي على واتساب <span>يتحدّث مباشرة مع المحادثة</span></div>
-        <dl class="fields" id="fields"></dl>
-        <div class="ali-s" id="ali-s">⏳ بانتظار أول عميل… جرّب المحادثة فوق</div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<section id="props"><div class="wrap">
-  <div class="sh">
-    <div><div class="kicker">عقارات مختارة</div><h2>فرص مختارة بعناية</h2><p>أمثلة توضيحية من مبانٍ أتممنا فيها صفقات فعلية. اسأل المساعد عن أي عقار.</p></div>
-    <div class="tabs" id="tabs"><button class="on" data-deal="">الكل</button><button data-deal="sale">للبيع</button><button data-deal="rent">للإيجار</button></div>
-  </div>
-  <div class="grid" id="grid"></div>
-</div></section>
-
-<section id="areas" style="padding-top:10px"><div class="wrap">
-  <div class="sh"><div><div class="kicker">خبرتنا</div><h2>مناطق نعرفها شارعاً شارعاً</h2><p>اضغط على أي منطقة ويشرح لك المساعد الأسعار والعوائد فيها.</p></div></div>
-  <div class="areas" id="area-list"></div>
-</div></section>
-
-<section class="dark" id="how"><div class="wrap">
-  <div class="sh"><div><div class="kicker">كيف نخدمك</div><h2>من أول سؤال حتى استلام المفتاح</h2><p>سواء كنت في دبي أو خارج الإمارات، نخدمك عن بُعد بالكامل.</p></div></div>
-  <div class="how">
-    <div class="step"><div class="n">1</div><b>رد فوري 24/7</b><p>مساعدنا الذكي يجاوبك بأي لغة وفي أي وقت، حتى لو كنت في أمريكا الساعة 3 الفجر بتوقيت دبي.</p></div>
-    <div class="step"><div class="n">2</div><b>نفهم احتياجك</b><p>سكن أو استثمار، الميزانية، المنطقة، كاش أو تمويل. نرشّح لك ما يناسبك فعلاً.</p></div>
-    <div class="step"><div class="n">3</div><b>معاينة أو فيديو</b><p>نحجز لك معاينة حضورية أو جولة فيديو مباشرة بالوقت اللي يناسبك.</p></div>
-    <div class="step"><div class="n">4</div><b>إتمام الصفقة</b><p>نتابع معك التفاوض والتمويل والتسجيل في دائرة الأراضي حتى تستلم المفتاح.</p></div>
-  </div>
-</div></section>
-
-<section id="about"><div class="wrap">
-  <div class="about">
-    <div class="mono">AS</div>
-    <div>
-      <div class="role">المؤسس والرئيس التنفيذي</div>
-      <h3>علي سالم</h3>
-      <p>شركة TAMM للعقارات شركة إماراتية يقودها علي سالم منذ 2018. يجمع بين الإدارة والمشاركة المباشرة في الصفقات، ويقدّم لكل عميل خدمة شخصية بالعربي والإنجليزي، من الشقة الأولى للمستثمر حتى المكاتب والفلل.</p>
-      <div class="facts"><span>🇦🇪 شركة إماراتية</span><span>BRN 48968</span><span>ORN 27030</span><span>العربية · English</span><span>⭐ تقييم 5/5</span></div>
-    </div>
-  </div>
-</div></section>
-
-<section id="contact" style="padding-top:0"><div class="wrap">
-  <div class="sh"><div><div class="kicker">تواصل معنا</div><h2>مكتبنا في قلب بزنس باي</h2></div></div>
-  <div class="contact">
-    <a class="cc" href="https://wa.me/971506285858" target="_blank" rel="noopener"><small>واتساب</small><b dir="ltr">+971 50 628 5858</b></a>
-    <a class="cc" href="tel:+971506285858"><small>اتصال</small><b dir="ltr">+971 50 628 5858</b></a>
-    <div class="cc"><small>العنوان</small><b>مكتب 2907، سيلفر تاور، بزنس باي، دبي</b></div>
-  </div>
-</div></section>
-
-<footer><div class="wrap">
-  <span>© TAMM Real Estate · ORN 27030 · دبي، الإمارات</span>
-  <span>نموذج تجريبي من إعداد مصطفى · <a href="proposal.pdf" style="color:#e4cc9c">المقترح الكامل (PDF)</a></span>
-</div></footer>
-
-<button class="fab" data-open-chat><i></i> اسأل المساعد</button>
-
-<script>
-const DEMO = {"base":"https://crm.tarnwell.dev/d/tamm-3fac0cc54b","listings":[{"id":"p3-studio","deal":"sale","type":"استوديو","typeEn":"Studio","building":"Peninsula Three","area":"بزنس باي","areaEn":"Business Bay","beds":0,"baths":1,"sqft":480,"price":1250000,"tag":"إطلالة على القناة","notes":"Ready, canal view, high rental demand, ~7% gross yield expected"},{"id":"binghatti-2br","deal":"sale","type":"شقة غرفتين","typeEn":"2BR Apartment","building":"Binghatti Canal","area":"بزنس باي","areaEn":"Business Bay","beds":2,"baths":3,"sqft":1150,"price":2350000,"tag":"مؤهلة للإقامة الذهبية","notes":"Over AED 2M so may qualify for the 10-year Golden Visa, canal-facing, new building"},{"id":"paramount-2br","deal":"rent","type":"شقة غرفتين مفروشة","typeEn":"2BR Furnished","building":"Paramount Tower Hotel & Residences","area":"بزنس باي","areaEn":"Business Bay","beds":2,"baths":2,"sqft":1300,"price":210000,"tag":"خدمات فندقية","notes":"Per year, fully furnished, hotel amenities, 1-4 cheques"},{"id":"capitalbay-studio","deal":"sale","type":"استوديو مؤجّر","typeEn":"Tenanted Studio","building":"Capital Bay Tower A","area":"بزنس باي","areaEn":"Business Bay","beds":0,"baths":1,"sqft":520,"price":865000,"tag":"دخل إيجاري من أول يوم","notes":"Tenanted, investor deal, rental income from day one"},{"id":"grande-1br","deal":"sale","type":"شقة غرفة","typeEn":"1BR Apartment","building":"Grande, Opera District","area":"داون تاون دبي","areaEn":"Downtown Dubai","beds":1,"baths":2,"sqft":820,"price":2700000,"tag":"إطلالة برج خليفة","notes":"Burj Khalifa and fountain view, premium, Golden Visa eligible range"},{"id":"collective-1br","deal":"rent","type":"شقة غرفة","typeEn":"1BR Apartment","building":"Collective Tower 1","area":"دبي هيلز","areaEn":"Dubai Hills Estate","beds":1,"baths":1,"sqft":650,"price":83000,"tag":"مجمّع عائلي","notes":"Per year, near Dubai Hills Mall and park, young professionals"},{"id":"irisbay-office","deal":"sale","type":"مكتب مجهّز","typeEn":"Fitted Office","building":"Iris Bay","area":"بزنس باي","areaEn":"Business Bay","beds":0,"baths":1,"sqft":1300,"price":2000000,"tag":"تجاري","notes":"Fitted office, partitions, parking, suits company setup"},{"id":"hayat-villa","deal":"sale","type":"فيلا 5 غرف","typeEn":"5BR Villa","building":"Hayat, Emaar South","area":"دبي الجنوب","areaEn":"Dubai South","beds":5,"baths":6,"sqft":4800,"price":5150000,"tag":"للعائلات","notes":"Family villa near Al Maktoum Airport and Expo City, payment plan possible"},{"id":"avencia-1br","deal":"sale","type":"شقة غرفة","typeEn":"1BR Apartment","building":"Avencia, Damac Hills 2","area":"داماك هيلز 2","areaEn":"Damac Hills 2","beds":1,"baths":2,"sqft":700,"price":690000,"tag":"أقل من 700 ألف","notes":"Entry-level budget, community living, good first investment"}]};
-(() => {
-  const $ = (id) => document.getElementById(id);
-  const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const fmt = (n) => Number(n).toLocaleString('en-US');
-  const L = DEMO.listings;
-
-  // ---------- listings ----------
-  const palettes = [['#1c2f52', '#3a5a94'], ['#14223d', '#6b5a3a'], ['#203a66', '#c6a467'], ['#243b5e', '#5d7fae'], ['#18284a', '#8a6d3b']];
-  const art = (l, i) => {
-    const [a, b] = palettes[i % palettes.length];
-    const villa = /villa|فيلا/i.test(l.typeEn);
-    const office = /office/i.test(l.typeEn);
-    const bld = villa
-      ? '<path d="M70 130 L140 80 L210 130 Z" fill="rgba(255,255,255,.18)"/><rect x="85" y="128" width="110" height="52" fill="rgba(255,255,255,.22)"/><rect x="128" y="148" width="24" height="32" fill="rgba(198,164,103,.8)"/><rect x="225" y="140" width="40" height="40" fill="rgba(255,255,255,.12)"/>'
-      : `<rect x="${office ? 90 : 110}" y="${office ? 40 : 25}" width="${office ? 90 : 60}" height="160" fill="rgba(255,255,255,.2)"/>`
-        + Array.from({ length: 7 }, (_, r) => Array.from({ length: office ? 5 : 3 }, (_, c) => `<rect x="${(office ? 98 : 118) + c * 17}" y="${(office ? 50 : 35) + r * 19}" width="10" height="11" fill="rgba(255,255,255,${(r * 3 + c) % 4 ? .25 : .7})"/>`).join('')).join('')
-        + '<rect x="200" y="85" width="50" height="120" fill="rgba(255,255,255,.12)"/><rect x="30" y="100" width="55" height="100" fill="rgba(255,255,255,.1)"/>';
-    return `<svg viewBox="0 0 300 170" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="g${i}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient></defs><rect width="300" height="170" fill="url(#g${i})"/><circle cx="245" cy="38" r="18" fill="rgba(228,204,156,.55)"/>${bld}<rect y="158" width="300" height="12" fill="rgba(0,0,0,.18)"/></svg>`;
-  };
-  let filter = { deal: '', area: '', min: 0, max: Infinity };
-  function renderGrid() {
-    const items = L.map((l, i) => ({ l, i })).filter(({ l }) => (!filter.deal || l.deal === filter.deal) && (!filter.area || l.area === filter.area) && l.price >= filter.min && l.price <= filter.max);
-    $('grid').innerHTML = items.length ? items.map(({ l, i }) => `
-      <article class="card">
-        <div class="art">${art(l, i)}<span class="badge ${l.deal}">${l.deal === 'rent' ? 'للإيجار' : 'للبيع'}</span><span class="tag">${esc(l.tag)}</span></div>
-        <div class="cb">
-          <div class="price">AED ${fmt(l.price)} ${l.deal === 'rent' ? '<small>/ سنوياً</small>' : ''}</div>
-          <h3>${esc(l.type)}</h3>
-          <div class="loc">📍 ${esc(l.building)} · ${esc(l.area)}</div>
-          <div class="specs"><span>🛏 ${l.beds ? l.beds + ' غرف' : (/office/i.test(l.typeEn) ? 'مكتب' : 'استوديو')}</span><span>🛁 ${l.baths}</span><span dir="ltr">${fmt(l.sqft)} sqft</span></div>
-          <button class="ask" data-ask="${esc(l.id)}">💬 اسأل المساعد عن هذا العقار</button>
+    <!-- STATS -->
+    <section class="section tight" id="stats">
+      <div class="wrap">
+        <div class="grid stats">
+          <div class="stat reveal"><b><span class="count" data-to="31">0</span></b><span data-i18n="st.deals">صفقة مُغلقة</span></div>
+          <div class="stat reveal"><b><span class="count" data-to="37" data-pre="AED " data-suf="M+">0</span></b><span data-i18n="st.value">قيمة الصفقات المُنجزة</span></div>
+          <div class="stat reveal"><b><span class="count" data-to="2018" data-plain>2018</span></b><span data-i18n="st.since">في سوق دبي منذ</span></div>
+          <div class="stat reveal"><b><span class="count" data-to="5" data-suf=".0">0</span><svg class="star"><use href="#i-star"/></svg></b><span data-i18n="st.rating">تقييم العملاء</span></div>
         </div>
-      </article>`).join('') : '<div class="empty">ما في عقار مطابق حالياً في العرض، لكن اسأل المساعد ويبحث لك فريق علي عن خيارات مناسبة.</div>';
-  }
-  renderGrid();
-  const areas = [...new Set(L.map((l) => l.area))];
-  $('s-area').innerHTML += areas.map((a) => `<option>${esc(a)}</option>`).join('');
-  document.querySelectorAll('#tabs button').forEach((b) => b.onclick = () => {
-    document.querySelectorAll('#tabs button').forEach((x) => x.classList.toggle('on', x === b));
-    filter.deal = b.dataset.deal; renderGrid();
-  });
-  $('search').onsubmit = (e) => {
-    e.preventDefault();
-    const [min, max] = ($('s-budget').value || '0-Infinity').split('-').map(Number);
-    filter = { deal: $('s-deal').value, area: $('s-area').value, min, max: max || Infinity };
-    document.querySelectorAll('#tabs button').forEach((x) => x.classList.toggle('on', x.dataset.deal === filter.deal));
-    renderGrid();
-    $('props').scrollIntoView({ behavior: 'smooth' });
-  };
-  const areaInfo = { 'بزنس باي': 'استوديو من 850 ألف · عوائد 6–8%', 'داون تاون دبي': 'إطلالات برج خليفة · فاخر', 'دبي هيلز': 'مجتمع عائلي · حدائق ومول', 'دبي الجنوب': 'فلل للعائلات · قرب المطار', 'داماك هيلز 2': 'أسعار مناسبة · أول استثمار' };
-  const extra = ['قرية جميرا الدائرية', 'ديسكفري جاردنز', 'مدينة دبي الرياضية'];
-  $('area-list').innerHTML = [...areas, ...extra].map((a) => `<div class="area" data-area="${esc(a)}"><b>${esc(a)}</b><span>${esc(areaInfo[a] || 'شقق للبيع والإيجار')}</span></div>`).join('');
+        <p class="note reveal" data-i18n="st.note">أرقام من سجل TAMM الموثّق على Property Finder.</p>
+      </div>
+    </section>
 
-  // ---------- chat ----------
-  const sid = Math.random().toString(36).slice(2, 10);
-  const history = [];
-  const leadState = {};
-  let busy = false;
-  const msgs = $('msgs');
-  const scroll = () => { msgs.scrollTop = msgs.scrollHeight; };
-  const bubble = (text, who) => { const d = document.createElement('div'); d.className = 'm ' + who; d.dir = 'auto'; d.innerHTML = esc(text).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/(^|\s)\*\s/g, '$1• '); msgs.appendChild(d); scroll(); return d; };
-  const chips = (list) => { $('chips').innerHTML = (list || []).map((c) => `<button class="chip" type="button" dir="auto">${esc(c)}</button>`).join(''); };
-  $('chips').onclick = (e) => { const c = e.target.closest('.chip'); if (c) send(c.textContent); };
+    <!-- PROPERTIES -->
+    <section class="section" id="properties">
+      <div class="wrap">
+        <div class="head-row">
+          <div class="head reveal">
+            <p class="eyebrow" data-i18n="p.eyebrow">عقارات مختارة</p>
+            <h2 data-i18n="p.title">فرص مختارة بعناية</h2>
+            <p class="sub" data-i18n="p.sub">أمثلة في مبانٍ أتممنا فيها صفقات فعلية. اسأل المساعد عن أي عقار.</p>
+          </div>
+          <div class="filters reveal" role="group" aria-label="Filter">
+            <button class="chip active" data-filter="all" data-i18n="f.all">الكل</button>
+            <button class="chip" data-filter="sale" data-i18n="f.sale">للبيع</button>
+            <button class="chip" data-filter="rent" data-i18n="f.rent">للإيجار</button>
+            <button class="chip" data-filter="com" data-i18n="f.com">تجاري</button>
+          </div>
+        </div>
+        <div class="grid props" id="propsGrid"></div>
+      </div>
+    </section>
 
-  const greet = 'حياك الله في TAMM Real Estate 👋\nأنا المساعد الذكي، أرد عليك على مدار الساعة وبأي لغة.\nتدوّر على شراء، إيجار، ولا استثمار؟';
-  bubble(greet, 'bot');
-  history.push({ role: 'model', text: greet });
-  chips(['أبي أستثمر في بزنس باي', 'أبحث عن شقة للإيجار', "I'm in the US, can I buy remotely?", 'أبي أحجز معاينة']);
+    <!-- AREAS -->
+    <section class="section" id="areas">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="eyebrow" data-i18n="a.eyebrow">خبرتنا</p>
+          <h2 data-i18n="a.title">مناطق نعرفها شارعاً شارعاً</h2>
+          <p class="sub" data-i18n="a.sub">اختر منطقة ويشرح لك المساعد الأسعار والعوائد فيها.</p>
+        </div>
+        <div class="grid areas" id="areasGrid"></div>
+      </div>
+    </section>
 
-  const labels = { name: 'الاسم', phone: 'الجوال', intent: 'الطلب', budget: 'الميزانية', area: 'المنطقة', bedrooms: 'الغرف', payment: 'الدفع', timeline: 'متى', location: 'مكان العميل', language: 'اللغة', interested_in: 'مهتم بـ' };
-  function renderLead(changed = []) {
-    $('fields').innerHTML = Object.keys(labels).map((k) => `<div><dt>${labels[k]}</dt><dd class="${changed.includes(k) ? 'new' : ''}" dir="auto">${esc(leadState[k] || '—')}</dd></div>`).join('');
-  }
-  renderLead();
+    <!-- SERVICES -->
+    <section class="section" id="services">
+      <div class="wrap">
+        <div class="head reveal">
+          <p class="eyebrow" data-i18n="sv.eyebrow">خدماتنا</p>
+          <h2 data-i18n="sv.title">كل ما تحتاجه في سوق دبي</h2>
+          <p class="sub" data-i18n="sv.sub">فريق واحد يرافقك من أول سؤال حتى استلام المفتاح.</p>
+        </div>
+        <div class="grid services" id="servicesGrid"></div>
+      </div>
+    </section>
 
-  async function send(text) {
-    text = String(text || '').trim();
-    if (!text || busy) return;
-    busy = true; chips([]);
-    bubble(text, 'me');
-    history.push({ role: 'user', text });
-    const t = document.createElement('div'); t.className = 'm bot typing'; t.innerHTML = '<i></i><i></i><i></i>'; msgs.appendChild(t); scroll();
-    try {
-      const r = await fetch(DEMO.base + '/chat', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ sid, messages: history }) });
-      const d = await r.json();
-      if (!r.ok) throw new Error(d.error);
-      t.remove();
-      bubble(d.reply, 'bot');
-      history.push({ role: 'model', text: d.reply });
-      const changed = [];
-      for (const [k, v] of Object.entries(d.lead || {})) if (v && labels[k] && leadState[k] !== String(v)) { leadState[k] = String(v); changed.push(k); }
-      if (changed.length) { renderLead(changed); $('ali-s').textContent = '✍️ المساعد يجمع بيانات العميل تلقائياً…'; }
-      if (d.booking) {
-        const b = d.booking;
-        const card = document.createElement('div'); card.className = 'booked';
-        card.innerHTML = `<b>✅ تم تأكيد الموعد</b><br>${esc(b.type || 'معاينة')} · ${esc(b.date)} · ${esc(b.time || '')}<br>${esc(b.property || '')}`;
-        msgs.appendChild(card); scroll();
-        $('ali-s').className = 'ali-s done';
-        $('ali-s').textContent = `✅ موعد جديد محجوز (${b.date} ${b.time || ''}) · أُرسل لعلي على واتساب + أُضيف للتقويم`;
-      }
-      chips(d.suggestions);
-    } catch {
-      t.remove();
-      bubble('عذراً، صار ضغط بسيط. حاول مرة ثانية بعد ثوانٍ 🙏', 'bot');
-      history.pop();
-    }
-    busy = false;
-    $('q').focus({ preventScroll: true });
-  }
-  $('form').onsubmit = (e) => { e.preventDefault(); const v = $('q').value; $('q').value = ''; send(v); };
+    <!-- AI ASSISTANT -->
+    <section class="section ai" id="assistant">
+      <div class="wrap ai-wrap">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="ai.eyebrow">لا تفوّت أي عميل</p>
+          <h2 data-i18n="ai.title">مساعد يعمل 24/7، وأنت تُغلق الصفقات</h2>
+          <p class="sub" data-i18n="ai.sub">عميل من نيويورك يسأل الساعة 3 الفجر بتوقيت دبي؟ المساعد يرد فوراً بلغته، يفهم احتياجه، يحجز له المعاينة، ويرسل لك ملخصاً جاهزاً.</p>
+          <ol class="steps">
+            <li><span class="ico"><svg><use href="#i-bolt"/></svg></span><div><b data-i18n="ai.s1">يرد خلال ثوانٍ</b><p data-i18n="ai.s1p">بالكتابة أو بمكالمة صوتية، بالعربي والإنجليزي والروسي والصيني وغيرها.</p></div></li>
+            <li><span class="ico"><svg><use href="#i-target"/></svg></span><div><b data-i18n="ai.s2">يفهم نوع المشتري</b><p data-i18n="ai.s2p">سكن أو استثمار، الميزانية، المنطقة، كاش أو تمويل، ومتى يريد الشراء.</p></div></li>
+            <li><span class="ico"><svg><use href="#i-cal"/></svg></span><div><b data-i18n="ai.s3">يحجز المعاينة</b><p data-i18n="ai.s3p">حضورية أو جولة فيديو، في الوقت الذي يناسب العميل وجدولك.</p></div></li>
+            <li><span class="ico"><svg><use href="#i-bell"/></svg></span><div><b data-i18n="ai.s4">ينبّهك على واتساب</b><p data-i18n="ai.s4p">بطاقة عميل كاملة تصلك فوراً، فلا تعيد السؤال من جديد.</p></div></li>
+          </ol>
+          <div class="btns">
+            <button class="btn btn-primary" type="button" data-chat><svg class="ic"><use href="#i-ai"/></svg><span data-i18n="ai.try">اكتب للمساعد الذكي</span></button>
+            <button class="btn btn-ghost" type="button" data-call><svg class="ic"><use href="#i-mic"/></svg><span data-i18n="ai.call">تحدّث معه بالصوت</span></button>
+          </div>
+        </div>
 
-  const toChat = (msg) => {
-    $('chat').scrollIntoView({ behavior: 'smooth', block: 'center' });
-    setTimeout(() => (msg ? send(msg) : $('q').focus({ preventScroll: true })), 450);
-  };
-  document.querySelectorAll('[data-open-chat]').forEach((b) => b.onclick = () => toChat());
-  $('grid').onclick = (e) => {
-    const b = e.target.closest('[data-ask]'); if (!b) return;
-    const l = L.find((x) => x.id === b.dataset.ask);
-    toChat(`أبي تفاصيل أكثر عن ${l.type} في ${l.building} (${l.deal === 'rent' ? 'إيجار' : 'بيع'} – AED ${fmt(l.price)})`);
-  };
-  const fab = document.querySelector('.fab');
-  new IntersectionObserver(([e]) => fab.classList.toggle('hide', e.isIntersecting), { threshold: 0.25 }).observe($('chat'));
-  $('area-list').onclick = (e) => { const a = e.target.closest('[data-area]'); if (a) toChat(`حدثني عن الاستثمار والأسعار في ${a.dataset.area}`); };
-})();
-</script>
+        <div class="phone reveal" aria-label="Lead notification preview">
+          <div class="phone-notch"></div>
+          <div class="phone-top"><span class="wa-av">T</span><div><b data-i18n="ph.name">TAMM · المساعد الذكي</b><small data-i18n="ph.sub">إشعار لعلي سالم</small></div></div>
+          <div class="phone-body">
+            <div class="wa-msg">
+              <p class="wa-h"><svg class="ic"><use href="#i-bell"/></svg><span id="leadTitle" data-i18n="ph.waiting">بانتظار أول عميل…</span></p>
+              <dl id="leadFields"></dl>
+              <p class="wa-foot" id="leadFoot" data-i18n="ph.hint">جرّب المحادثة أو المكالمة، وستمتلئ هذه البطاقة تلقائياً كما ستصلك على واتساب.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap about">
+        <div class="about-img reveal"><img src="https://images.unsplash.com/photo-1758448500688-3ababa93fd67?w=1200&q=70&auto=format&fit=crop" alt="" loading="lazy"><div class="about-badge"><b>2018</b><span data-i18n="ab.badge">في سوق دبي</span></div></div>
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="ab.eyebrow">من نحن</p>
+          <h2 data-i18n="ab.title">شركة إماراتية، وخدمة شخصية</h2>
+          <p class="sub" data-i18n="ab.p1">يقود TAMM Real Estate مؤسّسها علي سالم، الذي يجمع بين إدارة الشركة والمشاركة المباشرة في كل صفقة. خبرة تمتد منذ 2018 في بزنس باي ووسط دبي ودبي هيلز ودبي الجنوب.</p>
+          <blockquote data-i18n="ab.quote">«كل عميل عندنا له قصة واحتياج مختلف. مهمتنا أن نفهمه قبل أن نعرض عليه أي عقار.»</blockquote>
+          <p class="sig"><b data-i18n="ab.name">علي سالم</b><span data-i18n="ab.role">المؤسس والرئيس التنفيذي</span></p>
+          <div class="facts"><span>RERA ORN 27030</span><span>BRN 48968</span><span data-i18n="ab.langs">العربية · English</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="wrap contact">
+        <div class="reveal">
+          <p class="eyebrow" data-i18n="ct.eyebrow">تواصل معنا</p>
+          <h2 data-i18n="ct.title">لنجد عقارك القادم</h2>
+          <p class="sub" data-i18n="ct.sub">احجز معاينة أو مكالمة، وسيتواصل معك علي شخصياً.</p>
+          <p class="cards-h" data-i18n="ct.direct">تواصل مع علي مباشرة</p>
+          <div class="cards">
+            <a class="ccard human" href="https://wa.me/971506285858" target="_blank" rel="noopener"><span class="ico wa"><svg><use href="#i-wa"/></svg></span><div><small data-i18n="ct.wa">واتساب علي</small><b dir="ltr">+971 50 628 5858</b></div></a>
+            <a class="ccard human" href="tel:+971506285858"><span class="ico"><svg><use href="#i-phone"/></svg></span><div><small data-i18n="ct.call">اتصال هاتفي بعلي</small><b dir="ltr">+971 50 628 5858</b></div></a>
+            <div class="ccard"><span class="ico"><svg><use href="#i-pin"/></svg></span><div><small data-i18n="ct.office">المكتب</small><b data-i18n="ct.addr">مكتب 2907، سيلفر تاور، بزنس باي، دبي</b></div></div>
+          </div>
+          <p class="cards-h" data-i18n="ct.orAi">أو اسأل المساعد الذكي الآن، يرد فوراً</p>
+          <div class="ai-pair">
+            <button type="button" class="ai-btn" data-chat-open><svg class="ic"><use href="#i-ai"/></svg><span data-i18n="ct.aiChat">محادثة مع المساعد</span><i class="ai-badge">AI</i></button>
+            <button type="button" class="ai-btn" data-call><svg class="ic"><use href="#i-mic"/></svg><span data-i18n="ct.aiVoice">تحدّث معه بالصوت</span><i class="ai-badge">AI</i></button>
+          </div>
+        </div>
+        <form class="form reveal" id="bookForm" novalidate>
+          <h3 data-i18n="fm.title">احجز معاينة</h3>
+          <div class="row">
+            <label><span data-i18n="fm.name">الاسم</span><input name="name" required autocomplete="name"></label>
+            <label><span data-i18n="fm.phone">الجوال / واتساب</span><input name="phone" type="tel" required autocomplete="tel" dir="ltr"></label>
+          </div>
+          <div class="row">
+            <label><span data-i18n="fm.prop">العقار</span><select name="property" id="fmProp"></select></label>
+            <label><span data-i18n="fm.date">الموعد المفضّل</span><input name="date" type="datetime-local"></label>
+          </div>
+          <label><span data-i18n="fm.msg">ملاحظات (اختياري)</span><textarea name="message" rows="3"></textarea></label>
+          <button class="btn btn-primary" type="submit" data-i18n="fm.send">تأكيد الحجز</button>
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot">
+      <a href="#hero" class="logo" aria-label="TAMM Real Estate"><span class="logo-t">TAMM</span><span class="logo-s">REAL ESTATE</span></a>
+      <p data-i18n="ft.copy">© 2026 TAMM Real Estate · RERA ORN 27030 · دبي، الإمارات</p>
+      <p class="maker" data-i18n="ft.sample">نموذج تجريبي من إعداد مصطفى · ليس الموقع الرسمي</p>
+    </div>
+  </footer>
+
+  <!-- FLOATING ACTIONS -->
+  <div class="fabs">
+    <div class="fab-row">
+      <a class="fab-wa" href="https://wa.me/971506285858" target="_blank" rel="noopener" aria-label="WhatsApp Ali"><svg><use href="#i-wa"/></svg><span data-i18n="fab.wa">واتساب علي</span></a>
+      <button class="fab-msg" id="chatFab" type="button" aria-expanded="false" aria-controls="chat"><svg><use href="#i-ai"/></svg><span data-i18n="fab.msg">محادثة AI</span></button>
+    </div>
+    <button class="fab-call" type="button" data-call>
+      <span class="fab-ring"><svg><use href="#i-mic"/></svg></span>
+      <span class="fab-txt"><b><span class="long" data-i18n="fab.call">تحدّث مع المساعد الذكي</span><span class="short" data-i18n="fab.callShort">المساعد الصوتي</span><i class="ai-badge dark">AI</i></b><small data-i18n="fab.callSub">مكالمة صوتية مع الذكاء الاصطناعي</small></span>
+    </button>
+  </div>
+
+  <!-- CHAT -->
+  <section class="chat" id="chat" hidden aria-label="TAMM assistant">
+    <header class="chat-head">
+      <span class="chat-av"><svg><use href="#i-ai"/></svg></span>
+      <div><b><span data-i18n="chat.name">مساعد TAMM الذكي</span><i class="ai-badge">AI</i></b><small data-i18n="chat.status">متصل الآن · يرد فوراً</small></div>
+      <button class="chat-call" type="button" data-call aria-label="Talk to the AI by voice" title="Voice"><svg><use href="#i-mic"/></svg></button>
+      <button class="x" type="button" id="chatClose" aria-label="Close">×</button>
+    </header>
+    <div class="chat-body" id="chatBody" aria-live="polite"></div>
+    <div class="quick" id="chatQuick"></div>
+    <form class="chat-input" id="chatForm">
+      <input id="chatText" autocomplete="off" aria-label="Message" data-i18n-ph="chat.ph" placeholder="اكتب رسالتك…">
+      <button type="submit" aria-label="Send"><svg viewBox="0 0 24 24"><path d="M3 20l18-8L3 4v6l12 2-12 2z"/></svg></button>
+    </form>
+  </section>
+
+  <!-- LIVE VOICE CALL -->
+  <div class="call" id="callModal" hidden role="dialog" aria-modal="true" aria-labelledby="callTitle">
+    <button class="x" type="button" id="callX" aria-label="Close">×</button>
+    <div class="call-inner">
+      <p class="eyebrow" id="callTitle"><span data-i18n="call.title">مساعد TAMM الصوتي</span><i class="ai-badge">AI</i></p>
+      <div class="orb-wrap"><div class="orb" id="callOrb"><span>TAMM</span></div></div>
+      <p class="call-status" id="callStatus" role="status" aria-live="polite"></p>
+      <p class="call-timer" id="callTimer" dir="ltr">00:00</p>
+      <div class="mic-meter" id="micMeter" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><span data-i18n="call.mic">الميكروفون</span></div>
+      <p class="cap cap-ai" id="capAi" aria-live="polite"></p>
+      <p class="cap cap-me" id="capMe"></p>
+      <div class="call-lead" id="callLead" hidden><b data-i18n="call.saved">تم حفظ الطلب وإرساله لعلي</b><dl id="callLeadBody"></dl></div>
+      <div class="call-btns">
+        <button class="cbtn" type="button" id="callMute" aria-pressed="false"><svg><use href="#i-mic"/></svg><span data-i18n="call.mute">كتم</span></button>
+        <button class="cbtn end" type="button" id="callEnd"><svg viewBox="0 0 24 24"><path d="M12 9c-1.6 0-3.1.3-4.6.7v3.1c0 .4-.2.7-.6.9-1 .5-1.8 1.1-2.6 1.8-.2.2-.4.3-.7.3s-.5-.1-.7-.3L.3 13c-.2-.2-.3-.4-.3-.7s.1-.5.3-.7C3.3 8.8 7.4 7 12 7s8.7 1.8 11.7 4.6c.2.2.3.4.3.7s-.1.5-.3.7l-2.5 2.5c-.2.2-.4.3-.7.3s-.5-.1-.7-.3c-.8-.7-1.6-1.3-2.6-1.8-.4-.2-.6-.5-.6-.9V9.7C15.1 9.3 13.6 9 12 9z"/></svg><span data-i18n="call.end">إنهاء</span></button>
+      </div>
+      <p class="small" data-i18n="call.note">أنت تتحدث مع مساعد ذكاء اصطناعي، وليس مع علي. يصل ملخص المكالمة لعلي على واتساب. تحتاج إلى الميكروفون.</p>
+    </div>
+  </div>
+
+  <script src="config.js"></script>
+  <script src="app.js" defer></script>
+  <script src="voice.js" defer></script>
 </body>
 </html>
