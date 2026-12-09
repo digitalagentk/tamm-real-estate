@@ -88,8 +88,8 @@ html[dir="rtl"] .call-cta{padding:8px 8px 8px 22px}
 .search label{display:grid;padding:8px 16px;border-radius:14px;transition:background .2s;cursor:pointer}
 .search label:hover{background:rgba(255,255,255,.05)}
 .search label+label{border-inline-start:1px solid rgba(255,255,255,.08)}
-.search span{font-size:.72rem;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.12em}
-html[lang="ar"] .search span{letter-spacing:0;font-size:.82rem}
+.search label>span{font-size:.72rem;color:var(--gold);font-weight:700;text-transform:uppercase;letter-spacing:.12em}
+html[lang="ar"] .search label>span{letter-spacing:0;font-size:.82rem}
 .search select{background:none;border:0;color:var(--text);font-size:1rem;padding:2px 0;outline:none;cursor:pointer;-webkit-appearance:none;appearance:none}
 .search select option{background:var(--bg2);color:var(--text)}
 .search .btn{border-radius:16px}

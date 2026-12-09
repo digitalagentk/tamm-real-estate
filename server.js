@@ -59,6 +59,24 @@ Output ONLY JSON in this shape:
 "suggestions": 2-3 short quick replies in the visitor's language.`;
 }
 
+// The model is asked for JSON; if a reply comes back cut off or slightly malformed, recover what it said
+// instead of ever showing raw JSON to a visitor.
+function parseReply(text) {
+  const t = String(text || '').trim().replace(/^```(?:json)?\s*|\s*```$/g, '');
+  try { const o = JSON.parse(t); if (o && typeof o.reply === 'string') return o; } catch {}
+  const str = (re) => { const m = t.match(re); if (!m) return null; try { return JSON.parse(`"${m[1]}"`); } catch { return m[1]; } };
+  const reply = str(/"reply"\s*:\s*"((?:[^"\\]|\\.)*)"/) || str(/"reply"\s*:\s*"((?:[^"\\]|\\.)*)$/);
+  if (!reply) return t.startsWith('{') ? null : { reply: t };
+  const lead = {};
+  for (const k of ['name', 'phone', 'intent', 'budget', 'area', 'bedrooms', 'payment', 'timeline', 'location', 'property', 'language']) {
+    const v = str(new RegExp(`"${k}"\\s*:\\s*"((?:[^"\\\\]|\\\\.)*)"`)); if (v) lead[k] = v;
+  }
+  let booking = null;
+  const b = t.match(/"booking"\s*:\s*(\{[^{}]*\})/);
+  if (b) { try { booking = JSON.parse(b[1]); } catch {} }
+  return { reply, lead, booking };
+}
+
 const log = [];
 const remember = (entry) => { log.unshift({ at: new Date().toISOString(), ...entry }); log.length = Math.min(log.length, 400); };
 const counters = { day: '', chats: 0, calls: 0 };
@@ -103,7 +121,7 @@ app.post('/api/chat', chatLimit, json, async (req, res) => {
   const body = JSON.stringify({
     systemInstruction: { parts: [{ text: prompt('chat') }] },
     contents,
-    generationConfig: { responseMimeType: 'application/json', temperature: 0.6, maxOutputTokens: 1024 },
+    generationConfig: { responseMimeType: 'application/json', temperature: 0.6, maxOutputTokens: 4096 },
   });
   let out = null;
   for (const model of MODELS) {
@@ -114,7 +132,7 @@ app.post('/api/chat', chatLimit, json, async (req, res) => {
       const data = await r.json().catch(() => ({}));
       if (!r.ok) throw new Error((data.error && data.error.message) || `HTTP ${r.status}`);
       const text = (data.candidates?.[0]?.content?.parts || []).filter((p) => !p.thought).map((p) => p.text || '').join('');
-      try { out = JSON.parse(text); } catch { out = { reply: text.trim() }; }
+      out = parseReply(text);
       if (out && out.reply) break;
       throw new Error('empty reply');
     } catch (e) {
