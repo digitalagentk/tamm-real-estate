@@ -431,3 +431,7 @@ html[dir="rtl"] .chat-input svg{transform:scaleX(-1)}
   .fab-txt .ai-badge{margin-inline-start:6px}
 }
 .fab-txt .short{display:none}
+/* Lead card: a plain panel, not a phone */
+.phone{width:min(440px,100%);border-radius:24px;padding:0;background:none;box-shadow:0 30px 70px -30px rgba(0,0,0,.8);border:1px solid var(--line)}
+.phone-top{padding:16px 18px;border-radius:24px 24px 0 0}
+.phone-body{border-radius:0 0 24px 24px;min-height:0}
